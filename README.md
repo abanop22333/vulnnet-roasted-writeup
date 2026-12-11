@@ -1,6 +1,6 @@
 # Five Accounts, One Script, and a Domain: Breaking VulnNet: Roasted
 
-![VulnNet: Roasted room icon](https://cdn-images.tryhackme.com/room-icons/ef0d67108825cb45ab4f5644299de169.png)
+![VulnNet: Roasted room icon](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV848-W5v5jrdLgUnD0JyXv9qNNPOiHDf0f7RhB9nU-Q&s=10)
 
 *TryHackMe's VulnNet: Roasted room icon — an Active Directory lab built around Kerberos abuse and credential sprawl.*
 
